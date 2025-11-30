@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of محرر الصور الذكي (Smart Photo Editor)",
+  "description": "تطبيق لتحرير الصور الشخصية باستخدام الذكاء الاصطناعي، يتيح تغيير الخلفية والملابس بسهولة.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
